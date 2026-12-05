@@ -1,8 +1,8 @@
 #[derive(Debug)]
 struct Point(i32, i32); // Tuple struct for coordinates
-#[derive(Debug)]
 
 // Chapter 5
+#[derive(Debug)]
 enum VehicleKind {
     Car { passengers: u8 },
     Truck { capacity_tons: f32 },
