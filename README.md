@@ -12,6 +12,7 @@ C, C++, Rust, Go, Zig, Assembly.
 - [The Algorithm Design Manual](https://algorist.com/);
 - [Awesome C3](https://github.com/tonis2/Awesome.c3)
 - [The C3](https://c3-lang.org/)
+- [C3 Tutorial](https://learn-c3.org/)
 
 **The C++**
 - [C++ Reference](https://en.cppreference.com/w/);
