@@ -1,4 +1,4 @@
-// 13_state_pattern_enum.rs
+// state_pattern_enum.rs
 
 // Define the internal data for each specific state
 struct DraftPost { content: String }

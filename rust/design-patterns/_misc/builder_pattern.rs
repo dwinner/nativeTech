@@ -1,4 +1,4 @@
-// 12_builder_pattern.rs
+// builder_pattern.rs
 
 #[derive(Debug)] // To allow printing the final struct
 pub struct WindowConfig {

@@ -1,4 +1,4 @@
-// 14_observer_pattern.rs
+// observer_pattern.rs
 
 use std::rc::Rc;
 use std::cell::RefCell;
