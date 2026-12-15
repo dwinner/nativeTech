@@ -1,5 +1,5 @@
 # Native, system and low level.
-C, C++, Rust, Zig, Assembly.
+C, C++, Rust, Go, Zig, Assembly.
 
 **The C, C3**
 - [CURL](https://curl.haxx.se/libcurl/c/libcurl-tutorial.html);
