@@ -1,7 +1,7 @@
 # Native, system and low level.
 C, C++, Rust, Zig, Assembly.
 
-**C programming language**
+**The C, C3**
 - [CURL](https://curl.haxx.se/libcurl/c/libcurl-tutorial.html);
 - [Networking guide](https://masandilov.ru/network/guide_to_network_programming);
 - [IBM Knowledge Center](https://www.ibm.com/support/knowledgecenter/ssw_ibm_i_72/rzab6/xacceptboth.htm);
@@ -10,8 +10,9 @@ C, C++, Rust, Zig, Assembly.
 - [GStreamer](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/manual/manual.pdf);
 - [Serialization via TPL](http://troydhanson.github.io/tpl/index.html);
 - [The Algorithm Design Manual](https://algorist.com/);
+- [Awesome C3](https://github.com/tonis2/Awesome.c3)
 
-**C++ programming language**
+**The C++**
 - [C++ Reference](https://en.cppreference.com/w/);
 - [Dependency injection via Boost](https://habr.com/ru/company/infopulse/blog/248879/);
 - [CMake tutorial](https://riptutorial.com/Download/cmake.pdf), [Mastering CMake](https://lrita.github.io/images/posts/cplusplus/mastering-cmake.pdf);
@@ -25,6 +26,7 @@ C, C++, Rust, Zig, Assembly.
 
 **Zig**
 - [Introduction to Zig](https://pedropark99.github.io/zig-book/)
+- [Awesome Zig](https://github.com/zigcc/awesome-zig)
 
 **GO**
 - [Awesome Go](https://github.com/dariubs/gobooks)
