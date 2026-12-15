@@ -1,4 +1,4 @@
-# Native, system and low level.
+# Native, System, Low level.
 C, C++, Rust, Go, Zig, Assembly.
 
 **The C, C3**
