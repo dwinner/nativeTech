@@ -10,6 +10,7 @@ const CHUNK_SIZE: usize = 8 * 1024; // 8192 bytes
 /// Reads a file in chunks, reusing a buffer to count zero bytes.
 fn count_zero_bytes(file_path: &Path) -> io::Result<u64> {
     let file = File::open(file_path)?;
+    
     // Wrap in a BufReader for efficiency, even though we read in chunks.
     let mut reader = BufReader::new(file);
 
